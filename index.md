@@ -3,29 +3,57 @@
 _Last updated: 14 December 2026_
 
 This policy explains what the mobile game **Dawnwatch** ("the game"), published by
-**Xudoyberdi Egamberdiyev** ("we"), does with information.
+**Xudoyberdi Egamberdiyev** ("we"), does with information. The game is made for players of all
+ages, children included.
 
 ## Short version
-- The game collects **no personal data** and sends nothing about you anywhere.
-- It has no accounts, no ads, no analytics, no in-app purchases and needs no internet connection.
-- Your progress and settings stay on your device.
+- The game has no accounts and we do not collect, sell or store any personal data ourselves.
+- Your progress, settings and purchases are saved on your device.
+- The game shows ads through **Google AdMob**. All ad requests are marked as directed to
+  children: only non-personalised, family-friendly (rated G) ads are shown, and no consent form
+  is needed.
+- The game sells optional items (coin packs, No Ads, Hammer Pack) through **Google Play**. We
+  never see your payment details.
 
 ## Information stored on your device
-The game saves your progress (stars, coins, upgrades, tasks, records) and your settings (sound,
-music, vibration) in the app's private storage on your phone. This data is not sent to us or to
-anyone else and is deleted when you uninstall the game.
+The game saves your progress (stars, coins, upgrades, tasks, records), your settings (sound,
+music, vibration) and the items you bought in the app's private storage on your phone. This data
+is not sent to us and is deleted when you uninstall the game.
+
+## Advertising (Google AdMob)
+The game shows a full-screen ad now and then between battles (never during a battle, never in
+the first stages, never after buying No Ads), and optional rewarded videos that the player
+chooses to watch for coins. Ads are served by Google AdMob, a service of Google LLC.
+
+Every ad request is tagged "child-directed" and "under the age of consent" and limited to
+G-rated ads. Under these settings Google serves only contextual (non-personalised) ads and does
+not use the data for interest-based advertising or profiling. To deliver ads, measure them and
+prevent fraud, the AdMob SDK may still process:
+- device identifiers such as the advertising ID (limited as described above);
+- approximate location derived from the IP address;
+- ad interactions (for example that an ad was shown or tapped);
+- crash logs and diagnostics.
+
+How Google uses this data: https://policies.google.com/technologies/partner-sites and Google's
+Privacy Policy: https://policies.google.com/privacy. You can reset or delete your advertising ID
+in your Android settings.
+
+## In-app purchases (Google Play)
+Purchases are made through Google Play Billing. Google handles the payment and may ask for a
+parent's approval; we only receive confirmation that a purchase is valid, so the game can give
+the item on your device. Google's Privacy Policy applies to the payment.
 
 ## Permissions
-The game only asks Android for permission to vibrate the phone during battles. You can turn
-vibration off in the game's settings.
+The game uses the internet (for ads and purchases), the billing permission and vibration during
+battles (vibration can be turned off in the game's settings).
 
 ## Children
-The game is made for players of all ages. Because it collects no personal information at all, it
-collects none from children either.
+We do not knowingly collect personal information from children. Ads are limited as described
+above, and purchases go through Google Play, where parents can require approval for every
+purchase.
 
 ## Changes
-If the game ever adds features that handle data (for example ads or purchases), this policy will be
-updated at this address with a new date before that version is released.
+If this policy changes, the new version will be published at this address with a new date.
 
 ## Contact
 Questions about this policy: **xudikk.1@gmail.com**
@@ -36,12 +64,16 @@ Questions about this policy: **xudikk.1@gmail.com**
 
 _Oxirgi yangilanish: 2026-yil 14-dekabr_
 
-**Dawnwatch** o'yini (Xudoyberdi Egamberdiyev):
+**Dawnwatch** o'yini (Xudoyberdi Egamberdiyev) hamma yoshdagilar, jumladan bolalar uchun:
 
-- O'yin hech qanday shaxsiy ma'lumot yig'maydi va hech qayerga yubormaydi.
-- Akkaunt, reklama, analitika va xaridlar yo'q, internet kerak emas.
-- Yutuqlar va sozlamalar faqat telefoningizda saqlanadi va o'yin o'chirilganda o'chadi.
-- O'yin faqat jang paytida telefonni titratish ruxsatini ishlatadi (sozlamalarda o'chirsa bo'ladi).
+- Akkaunt yo'q, biz o'zimiz shaxsiy ma'lumot yig'maymiz, sotmaymiz va saqlamaymiz.
+- Yutuqlar, sozlamalar va xaridlar faqat telefoningizda saqlanadi.
+- O'yinda **Google AdMob** reklamasi bor. Har bir so'rov "bolalarga mo'ljallangan" deb belgilanadi:
+  faqat shaxsiylashtirilmagan, oilaviy (G) reklama ko'rsatiladi. AdMob reklamani yetkazish va
+  firibgarlikka qarshi kurash uchun qurilma identifikatorlari, IP dan taxminiy joylashuv,
+  reklama bilan o'zaro ta'sir va nosozlik ma'lumotlarini (cheklangan holda) ishlatishi mumkin.
+- Ixtiyoriy xaridlar (tangalar, reklamasiz rejim, bolg'alar to'plami) Google Play orqali.
+  To'lov ma'lumotlarini biz ko'rmaymiz.
 
 Savollar uchun: **xudikk.1@gmail.com**
 
@@ -51,11 +83,15 @@ Savollar uchun: **xudikk.1@gmail.com**
 
 _Последнее обновление: 14 декабря 2026 г._
 
-Игра **Dawnwatch** (разработчик Xudoyberdi Egamberdiyev):
+Игра **Dawnwatch** (разработчик Xudoyberdi Egamberdiyev) для игроков любого возраста, включая детей:
 
-- Игра не собирает персональные данные и никуда их не отправляет.
-- Нет аккаунтов, рекламы, аналитики и покупок, интернет не нужен.
-- Прогресс и настройки хранятся только на вашем телефоне и удаляются вместе с игрой.
-- Игра использует только разрешение на вибрацию во время боя (её можно выключить в настройках).
+- Нет аккаунтов; мы сами не собираем, не продаём и не храним персональные данные.
+- Прогресс, настройки и покупки хранятся только на вашем телефоне.
+- В игре есть реклама **Google AdMob**. Каждый запрос помечен как предназначенный для детей:
+  показывается только неперсонализированная семейная (G) реклама. AdMob может в ограниченном
+  объёме использовать идентификаторы устройства, приблизительное местоположение по IP,
+  взаимодействия с рекламой и данные о сбоях для показа рекламы и защиты от мошенничества.
+- Необязательные покупки (монеты, отключение рекламы, набор молотов) через Google Play.
+  Платёжные данные мы не видим.
 
 Вопросы: **xudikk.1@gmail.com**
